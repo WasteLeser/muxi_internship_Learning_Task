@@ -6,10 +6,7 @@
 
 **READ仅用于记录进度，学习内容与作业将放入文件夹用于分类与展示**
 
-
-
-
-个人博客在重建中
+来看看我的[个人博客](https://wasteleser.github.io/)吧！
 
 <details>
 <summary>第一周主线任务</summary>
@@ -190,7 +187,8 @@
 <details>
 <summary>第四周主线任务</summary>
 
-> 请输入文本
+- [x] 利用学习内容完成用户管理系统
+  较简陋，后续我会重写
 
 </details>
 
@@ -207,7 +205,8 @@
 <details>
 <summary>第六周主线任务</summary>
 
-> 请输入文本
+- [x] 在本地配置Linux环境
+- [x] 完成[小游戏](https://deep-inside-the-container.muxixyz.com/start)
 
 
 </details>
@@ -216,7 +215,9 @@
 <details>
 <summary>第七周主线任务</summary>
 
-> 请输入文本
+- [x] 学习 MVC 架构、GORM、ER 图与 UML 图，并完成学校图书馆系统后端服务（Gin + GORM + MySQL）
+
+接口说明详见 [`7thWeekTask/library-system`](7thWeekTask/README.md)
 
 
 
